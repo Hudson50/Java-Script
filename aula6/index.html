@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corversor</title>
+</head>
+<body>
+    <h1>Conversor em dolar</h1>
+    <input type="number" placeholder="Valor em reais">
+    <button onclick="convert()">Converter</button>
+</body>
+
+<script>
+    const valorReal = document.querySelector("input")
+
+    function convert(){
+        const valorConvertido = valorReal.value / 5.67
+
+        alert(`O valor é ${valorConvertido} dolares`)
+    }
+</script>
+</html>
